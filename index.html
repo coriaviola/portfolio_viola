@@ -1,0 +1,158 @@
+ <!doctype html>
+ <html>
+ <head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&display=swap" rel="stylesheet">
+  
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  
+  <style>
+    body {
+      font-family: 'Press Start 2P', static;
+    }
+    
+    h1 {
+      font-size: 4vw;
+      
+    }
+    
+    
+  </style>
+  <style>
+    .grid-container {
+      margin-right: 5%;
+      margin-left: 5%;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+    
+    .grid-container img {
+      width: 100%;
+      height: auto;
+    }
+  </style>
+  
+  <style>
+    .grid-container {
+      margin-right: 5%;
+      margin-left: 5%;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+    
+    .grid-container img {
+      width: 100%;
+      height: auto;
+    }
+  </style>
+  
+  
+  
+  <style>
+    .sfondo-sfumato {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-image: linear-gradient(to bottom, #0000ff, #000000);
+      height: 700px; 
+      color: rgb(0, 0, 0); 
+      align-items: center;
+    }
+  </style>
+  
+  
+  
+  
+</head>
+<body>
+  
+  <section id="section1" class= "bg-white flex items-center justify-center h-screen">
+    <div>
+      <img src="animazione portfolio_1.gif" alt="GIF animata" width=1268 height=740>
+    </div>
+  </section>
+  
+  
+  
+  
+  
+  <section id="section2" class="h-screen bg-blue flex items-center justify-center">
+    <div class="title font-bold text-center leading-tight">
+      <div class="title text-[3vw] text-blue-600">Operatrice</div>
+      <div class="title text-[3vw] text-blue-600">Grafica</div>
+      <div class="title text-[3vw] text-blue-600">Multimediale</div>
+      <div style="margin-bottom: 40px;"></div>
+      <div class="title text-[0.8vw] text-black"> -Tecnica Multimediale- </div>
+    </div>
+  </section>
+  
+  <section class="sfondo-sfumato" class="h-screen bg-blue-600  flex items-center justify-center">
+    <div class="grid-container">
+      <img src="COPERTINA.png" alt="Descrizione immagine 1" height="33%" width="33%">
+      <img src="LOCANDINA YEAT.jpg" alt="Descrizione immagine 2" height="33%" width="33%">
+      <img src="POST INSTAGRAM YEAT.jpg" alt="Descrizione immagine 3" height="33%" width="33%">
+      <!-- Aggiungi altre immagini qui -->
+    </div>
+    
+  </body> 
+</section>
+
+
+
+
+
+
+<section id="section5" class="h-screen bg-black flex items-center justify-center">
+  <div class="grid-container2">
+    <div class="title text-[5vw] text-blue-600">
+      @coriaviola_
+    </div>
+    <br>
+    <div class="title text-[2vw] text-blue-600">
+      per vedere più lavori
+    </div>
+  </div>
+</section>
+<script>
+  //gsap.from("h1 div", {y: 200, opacity: 0, duration: 1, stagger: 0.1});
+  gsap.from("#section2 .title div", {
+    scrollTrigger: {
+      trigger: "#section2",
+      // start: "top center",
+      // end: "bottom top",
+      // toggleActions: "play none none reset",
+      markers: true,
+      scrub: true,
+      pin: true,
+    },
+    y: 100,
+    opacity: 0,
+    duration: 1,
+    stagger: 0.2,
+  });
+  
+  gsap.from("#section3 .title", {
+    scrollTrigger: {
+      trigger: "#section3",
+      // start: "top center",
+      // end: "bottom top",
+      // toggleActions: "play none none reset",
+      markers: true,
+      scrub: true,
+      pin: true,
+    },
+    x: -800,
+    opacity: 0,
+    duration: 1,
+  });
+</script>
+</body>
+</html>
